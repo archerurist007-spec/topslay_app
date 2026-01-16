@@ -1,0 +1,44 @@
+name: topslay_app
+description: Приложение для работы с системой Topslay
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Основные зависимости
+  equatable: ^2.0.3
+  flutter_bloc: ^9.1.1
+  dio: ^5.9.0
+  get_it: ^9.2.0
+  google_fonts: ^7.0.2
+  http: ^1.6.0
+  shared_preferences: ^2.0.13
+  provider: ^6.0.3
+  cupertino_icons: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Ассеты
+  assets:
+    - assets/images/
+    - assets/icons/
+    # Убрали несуществующую директорию localization
+
+  # Шрифты
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
